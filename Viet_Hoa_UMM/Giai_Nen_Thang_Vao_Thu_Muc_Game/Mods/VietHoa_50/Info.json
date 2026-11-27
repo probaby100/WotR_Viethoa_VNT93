@@ -1,0 +1,15 @@
+{
+  "Id": "VietHoa_50",
+  "DisplayName": "Việt Hóa Pathfinder: WotR - Bản 50% (Giữ thuật ngữ tiếng Anh - VNT93)",
+  "Author": "AI & VNT93",
+  "Version": "1.1.0",
+  "ManagerVersion": "0.23.0",
+  "Requirements": [],
+  "LoadAfter": [
+    "VietHoa_100"
+  ],
+  "AssemblyName": "VietHoa_50.dll",
+  "EntryMethod": "PathfinderWotRVietHoa50.Main.Load",
+  "HomePage": "",
+  "Repository": ""
+}
