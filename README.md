@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Việt Hóa Pathfinder: Wrath of the Righteous — Enhanced Edition (50% & 100%)
 
 > **Dịch bởi AI - Hiệu chỉnh bởi VNT93.**  
@@ -67,3 +68,14 @@ Khi đang ở trong game (tại Menu chính hoặc bất kỳ lúc nào đang ch
 > **Credits & Open-Source License Notice:**
 > - **Vietnamese Localization:** Translated with AI assistance, edited and curated by **VNT93** (100% Free Localization).
 > - **Drop-in Runtime Loader (No `.exe` Executables / 100% Offline):** Includes **UnityDoorstop** (`winhttp.dll` by NeighTools, Public Domain / CC0) and a Vietnamese-localized runtime library of **Unity Mod Manager** by **newman55** (`https://github.com/newman55/unity-mod-manager`), distributed under the **MIT License** (original `LICENSE` and `THIRD_PARTY_NOTICES.txt` included inside the archive). Contains zero `.exe` executables and zero external network/auto-update connections.
+=======
+Hướng dẫn cài đặt
+
+Giải nén ra và sao chép vào thư mục gốc của game.
+
+Dùng thư mục "Dịch 50" để chơi game với kỹ năng và danh từ giữ nguyên như bản tiếng Anh.
+
+Dùng thư mục "Dịch 100" để chơi game Việt hóa trọn vẹn nhất.
+
+Sử dụng "TRA_CUU_THUAT_NGU_PATHFINDER_WOTR.xlsx" đính kèm theo file zip để tra cứu game khi chơi, lưu ý việc tra cứu sẽ làm lộ cốt truyện, trực tiếp làm giảm trải nghiệm game.
+>>>>>>> 81a6e344297651e2fbc654b34a1bfd14a5ca9731
