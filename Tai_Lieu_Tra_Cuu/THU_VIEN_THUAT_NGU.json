@@ -457,7 +457,7 @@
     {
       "en": "DC",
       "dich_50": "DC",
-      "dich_100": "Độ khó"
+      "dich_100": "Độ Khó"
     },
     {
       "en": "Base Attack Bonus",
@@ -656,8 +656,8 @@
     {
       "en": "CR",
       "dich_50": "CR",
-      "dich_100": "Cấp Thử Thách",
-      "note": "Challenge Rating — Chỉ số đánh giá độ nguy hiểm của sinh vật/cuộc chạm trán"
+      "dich_100": "Độ Nguy Hiểm",
+      "note": "Challenge Rating — Chỉ số đánh giá độ nguy hiểm của sinh vật hoặc cuộc chạm trán"
     }
   ],
   "skills": [
@@ -855,7 +855,8 @@
     {
       "en": "Touch Attack",
       "dich_50": "Touch Attack",
-      "dich_100": "Đòn Chạm Cận Chiến"
+      "dich_100": "Đòn Chạm",
+      "note": "Đòn đánh bỏ qua giáp vật lý, nhắm vào Giáp Chạm (Melee Touch Attack = Đòn Chạm Cận Chiến; Ranged Touch Attack = Đòn Chạm Tầm Xa)"
     },
     {
       "en": "Ranged Touch Attack",
@@ -2105,8 +2106,8 @@
     {
       "en": "Hippogriff",
       "dich_50": "Hippogriff",
-      "dich_100": "Điểu Sư",
-      "note": "Sinh vật thần thoại lai giữa đại bàng và ngựa"
+      "dich_100": "Ưng Mã",
+      "note": "Sinh vật thần thoại lai giữa đại bàng và ngựa (phân biệt với Điểu Sư = Griffon)"
     },
     {
       "en": "Demodand",
@@ -2879,8 +2880,8 @@
     {
       "en": "Sable Company Marine",
       "dich_50": "Sable Company Marine",
-      "dich_100": "Lính Thủy Quân Cưỡi Điểu Sư",
-      "note": "Nhánh Ranger (DLC6) có thú cưỡi Điểu Sư (Hippogriff) bay vồ từ xa"
+      "dich_100": "Lính Thủy Quân Cưỡi Ưng Mã",
+      "note": "Nhánh Ranger (DLC6) có thú cưỡi Ưng Mã (Hippogriff) bay vồ từ xa"
     },
     {
       "en": "Manticore Shifter",
@@ -2914,7 +2915,7 @@
     {
       "en": "Bloodline",
       "dich_50": "Bloodline",
-      "dich_100": "Huyết thống"
+      "dich_100": "Huyết Mạch"
     },
     {
       "en": "Archetype",
@@ -4870,12 +4871,14 @@
     {
       "en": "Azata",
       "dich_50": "Azata",
-      "dich_100": "Azata (Tinh Linh Tự Do)"
+      "dich_100": "Tinh Linh Tự Do",
+      "note": "Con đường Thần Thoại Hỗn Loạn Thiện (Chaotic Good), đồng hành cùng rồng nhỏ Aivu"
     },
     {
       "en": "Lich",
       "dich_50": "Lich",
-      "dich_100": "Chúa Tể Xác Sống (Lich)"
+      "dich_100": "Chúa Tể Xác Sống",
+      "note": "Con đường Thần Thoại Tử Linh bất tử, điều khiển quân đoàn xác sống và cộng gộp sách phép Bí Thuật"
     },
     {
       "en": "Trickster",
@@ -4885,7 +4888,8 @@
     {
       "en": "Aeon",
       "dich_50": "Aeon",
-      "dich_100": "Aeon (Phán Quan Vũ Trụ)"
+      "dich_100": "Phán Quan Vũ Trụ",
+      "note": "Con đường Thần Thoại Trật Tự Trung Lập bảo vệ luật cân bằng vũ trụ và sửa chữa dòng thời gian"
     },
     {
       "en": "Gold Dragon",
@@ -5264,7 +5268,8 @@
     {
       "en": "Bolstered Spell",
       "dich_50": "Bolstered",
-      "dich_100": "Phép Khuếch Đại"
+      "dich_100": "Phép Gia Cường",
+      "note": "Siêu Ma Thuật tăng +2 sát thương mỗi viên xúc xắc và gây sát thương lan (phân biệt với Intensified Spell = Phép Khuếch Đại)"
     },
     {
       "en": "Heightened Spell",
@@ -5474,12 +5479,14 @@
     {
       "en": "Positive Energy",
       "dich_50": "Positive Energy",
-      "dich_100": "Năng Lượng Dương (Chữa Lành)"
+      "dich_100": "Năng Lượng Dương",
+      "note": "Chữa lành cho sinh vật sống và gây sát thương lên Xác Sống"
     },
     {
       "en": "Negative Energy",
       "dich_50": "Negative Energy",
-      "dich_100": "Năng Lượng Âm (Hoại Tử)"
+      "dich_100": "Năng Lượng Âm",
+      "note": "Năng lượng hoại tử gây sát thương lên sinh vật sống và chữa lành cho Xác Sống"
     },
     {
       "en": "Holy",
@@ -6104,7 +6111,7 @@
     {
       "en": "Metamagic (Bolster Spell)",
       "dich_50": "Metamagic (Bolster Spell)",
-      "dich_100": "Siêu Ma Thuật (Khuếch Đại)",
+      "dich_100": "Siêu Ma Thuật (Gia Cường)",
       "note": "Tăng sát thương mỗi xúc xắc và gây sát thương lan nhẹ (+1 cấp ô phép)"
     },
     {
@@ -8649,13 +8656,14 @@
     {
       "en": "Radiance",
       "dich_50": "Radiance",
-      "dich_100": "Quang Minh Kiếm (Radiance)"
+      "dich_100": "Quang Minh Kiếm",
+      "note": "Thanh trường kiếm thánh huyền thoại của Hiệp Sĩ Thánh Chiến Yaniel, có thể nâng cấp suốt 6 chương"
     },
     {
       "en": "Sword of Valor",
       "dich_50": "Sword of Valor",
-      "dich_100": "Ngọn Cờ Dũng Khí (Sword of Valor)",
-      "note": "Thánh tích ngọn cờ của Iomedae treo trên thành Drezen"
+      "dich_100": "Ngọn Cờ Dũng Khí",
+      "note": "Thánh tích ngọn cờ của Nữ Thần Iomedae treo trên pháo đài Drezen giúp ngăn ác quỷ dịch chuyển"
     },
     {
       "en": "Wardstone",
@@ -8689,7 +8697,7 @@
       "en": "Terendelev's Scale",
       "dich_50": "Terendelev's Scale",
       "dich_100": "Vảy Rồng Của Terendelev",
-      "note": "Vật phẩm nhặt ở đầu game dùng hồi sinh đồng đội và mở nhiệm vụ у Người Kể Chuyện"
+      "note": "Vật phẩm nhặt ở đầu game dùng hồi sinh đồng đội và mở nhiệm vụ ở Người Kể Chuyện"
     },
     {
       "en": "Terendelev's Claw",
@@ -10182,13 +10190,14 @@
     {
       "en": "Enigma",
       "dich_50": "Enigma",
-      "dich_100": "Kim Tự Tháp Bí Ẩn (Enigma)",
-      "note": "Mê cung giải đố lớn cuối chuỗi nhiệm vụ cá nhân của Nenio ở Chương 5 (puzzle)"
+      "dich_100": "Kim Tự Tháp Bí Ẩn",
+      "note": "Mê cung giải đố lớn cuối chuỗi nhiệm vụ cá nhân của Nenio ở Chương 5 (Enigma / puzzle)"
     },
     {
       "en": "Threshold",
       "dich_50": "Threshold",
-      "dich_100": "Pháo Đài Ngưỡng Cửa (Threshold)"
+      "dich_100": "Pháo Đài Ngưỡng Cửa",
+      "note": "Thành trì cuối cùng ngay miệng Vết Rách Thế Giới ở Chương 6"
     },
     {
       "en": "Rasping Rifts",
@@ -10931,8 +10940,8 @@
     {
       "en": "Paralictor",
       "dich_50": "Paralictor",
-      "dich_100": "Paralictor (Chỉ Huy Địa Ngục)",
-      "note": "Cấp bậc của Regill"
+      "dich_100": "Chỉ Huy Địa Ngục",
+      "note": "Cấp bậc chỉ huy cao cấp của Hiệp Sĩ Địa Ngục (như Regill Derenge)"
     },
     {
       "en": "Cult of the Ivory Labyrinth",
@@ -10963,17 +10972,20 @@
     {
       "en": "The Inheritor",
       "dich_50": "The Inheritor (Iomedae)",
-      "dich_100": "Đấng Kế Thừa (Iomedae)"
+      "dich_100": "Đấng Kế Thừa",
+      "note": "Danh hiệu của Nữ Thần Iomedae"
     },
     {
       "en": "Lady in Shadow",
       "dich_50": "Lady in Shadow (Nocticula)",
-      "dich_100": "Nữ Chúa Bóng Đêm (Nocticula)"
+      "dich_100": "Nữ Chúa Bóng Đêm",
+      "note": "Danh hiệu của Chúa Quỷ Nocticula tại Alushinyrra"
     },
     {
       "en": "Lord of the Locust Host",
       "dich_50": "Lord of the Locust Host (Deskari)",
-      "dich_100": "Chúa Tể Bầy Châu Chấu (Deskari)"
+      "dich_100": "Chúa Tể Bầy Châu Chấu",
+      "note": "Danh hiệu của Chúa Quỷ Deskari"
     },
     {
       "en": "Finance Points",
@@ -10994,7 +11006,8 @@
     {
       "en": "Morale",
       "dich_50": "Morale",
-      "dich_100": "Nhuệ Khí Quân Đội"
+      "dich_100": "Nhuệ Khí",
+      "note": "Điểm cộng Nhuệ Khí cá nhân (Morale Bonus); dùng 'Nhuệ Khí Quân Đội' riêng cho chỉ số tinh thần của đạo quân Thập Tự Chinh"
     },
     {
       "en": "Decree",
@@ -11196,8 +11209,8 @@
     {
       "en": "Playful Darkness",
       "dich_50": "Playful Darkness",
-      "dich_100": "Bóng Tối Đùa Giỡn (Playful Darkness)",
-      "note": "Trùm ẩn khó bậc nhất game nằm ở đáy Đền Thờ Nửa Đêm (Midnight Fane)"
+      "dich_100": "Bóng Tối Đùa Giỡn",
+      "note": "Trùm ẩn siêu mạnh tại Đền Thờ Nửa Đêm (Midnight Fane) ở Chương 3"
     },
     {
       "en": "Terendelev",

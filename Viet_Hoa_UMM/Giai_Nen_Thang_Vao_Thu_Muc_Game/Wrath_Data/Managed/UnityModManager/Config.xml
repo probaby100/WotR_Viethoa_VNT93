@@ -3,7 +3,7 @@
   <Folder>Pathfinder Second Adventure</Folder>
   <ModsDirectory>Mods</ModsDirectory>
   <ModInfo>Info.json</ModInfo>
-  <EntryPoint>[UnityEngine.UIModule.dll]UnityEngine.Canvas.cctor:Before</EntryPoint>
+  <EntryPoint>[UnityEngine.UIModule.dll]UnityEngine.Canvas.ctor:Before</EntryPoint>
   <StartingPoint>[Assembly-CSharp.dll]Kingmaker.GameStarter.Awake:Before</StartingPoint>
   <UIStartingPoint>[Assembly-CSharp.dll]Kingmaker.MainMenu.Start:After</UIStartingPoint>
   <GameExe>Wrath.exe</GameExe>
