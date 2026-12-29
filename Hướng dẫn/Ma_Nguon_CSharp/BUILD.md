@@ -1,4 +1,4 @@
-﻿# Pathfinder: Wrath of the Righteous — Vietnamese Localization UMM Mod (`v1.2.0` Source Code)
+﻿# Pathfinder: Wrath of the Righteous — Vietnamese Localization UMM Mod (`v2.0.0` Source Code)
 
 - **Author:** AI & VNT93 (100% Free Localization)
 - **License:** MIT License

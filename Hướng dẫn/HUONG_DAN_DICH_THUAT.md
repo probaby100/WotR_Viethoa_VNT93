@@ -1,26 +1,26 @@
 # HƯỚNG DẪN DỊCH THUẬT PATHFINDER: WRATH OF THE RIGHTEOUS (ENHANCED EDITION)
 
-> **Phiên bản game chuẩn:** `2.7.0x` (Enhanced Edition — `110.401` chuỗi văn bản trong `enGB.json`, `252.498` tệp cấu trúc `.jbp` trong `blueprints.zip`)  
-> **Ngôn ngữ nguồn duy nhất:** Tiếng Anh (`Wrath_Data/StreamingAssets/Localization/enGB.json`)  
-> **Slot ngôn ngữ chép đè:** Tiếng Tây Ban Nha (`Wrath_Data/StreamingAssets/Localization/esES.json`)  
-> **Thư viện thuật ngữ đối chiếu:** `THU_VIEN_THUAT_NGU.json` (cùng thư mục gốc dự án)
+> **Phiên bản Việt hóa:** `v2.0.0` — Tương thích *Pathfinder: Wrath of the Righteous — Enhanced Edition* (`v2.7.0x`, `110.401` chuỗi văn bản trong `enGB.json`, `252.498` tệp cấu trúc `.jbp` trong `blueprints.zip`)  
+> **Ngôn ngữ nguồn chính:** Tiếng Anh (`Wrath_Data/StreamingAssets/Localization/enGB.json`) đối chiếu ngữ pháp đa ngữ chỉ đọc (`deDE.json`, `ruRU.json`, `zhCN.json`) & đồ thị hội thoại hệ thống (`wotr_system.sqlite`)  
+> **Cơ chế phân phối:** UnityDoorstop + Unity Mod Manager ngoại tuyến (`0` tệp `.exe`, không sửa tệp gốc, giữ nguyên nhãn ngôn ngữ mặc định trong Settings)  
+> **Thư viện thuật ngữ đối chiếu:** `THU_VIEN_THUAT_NGU.json` & `Thu_vien_thuat_ngu_AI.json` (`2.077+` thuật ngữ song bản + `36` hồ sơ nhân vật khóa `canon_lock`)
 
 ---
 
 ## 1. Cấu trúc Không gian Làm việc & Quy tắc An toàn Tệp
 
 1. **Thư mục game gốc (Tuyệt đối Chỉ đọc — Read-Only):**
-   - Đường dẫn: `d:\Pathfinder Wrath of the Righteous - Enhanced Edition`
-   - Chỉ dùng để đọc dữ liệu gốc (`enGB.json`, `blueprints.zip`, `Bundles`, `Wrath_Data`). Tuyệt đối không ghi, chỉnh sửa hay xóa bất kỳ tệp nào tại đây.
-2. **Thư mục làm việc chính:**
-   - Đường dẫn: `c:\Users\tuyen\OneDrive\Desktop\5 Pathfinder Wrath of the Righteous`
-   - Nơi lưu trữ duy nhất 2 tài liệu chuẩn của dự án (`HUONG_DAN_DICH_THUAT.md` và `THU_VIEN_THUAT_NGU.json`) cùng 2 thư mục đóng gói bản dịch độc lập:
-     - **`1 Dich 50/`**: Dành cho người chơi thường xuyên tra cứu hướng dẫn xây dựng nhân vật (build), công thức phép, nhiệm vụ và vật phẩm bằng tiếng Anh trên mạng (Wiki Fextralife, Reddit, Neoseeker...).
-     - **`2 Dich 100/`**: Dành cho người chơi muốn trải nghiệm cốt truyện và thế giới trọn vẹn 100% bằng tiếng Việt với vốn tiếng Anh gần bằng 0.
-3. **Cấu trúc tệp chép đè bên trong mỗi bản (`1 Dich 50` & `2 Dich 100`):**
-   - `Bundles/ui` và 11 tệp `Bundles/*.res` + `Wrath_Data/resources.assets` & `Wrath_Data/sharedassets0.assets`: Bộ phông chữ SDF `2048x2048` tiếng Việt thẩm mỹ cao (*Lora* & *Chatelaine WF* trung cổ).
-   - `Wrath_Data/StreamingAssets/Localization/esES.json`: Tệp bản dịch tiếng Việt chính.
-   - `Wrath_Data/StreamingAssets/Localization/enGB.json` & `IntroductoryText*.json`: Giữ nguyên bản tiếng Anh gốc nhưng đổi nhãn `Español` thành **`Tiếng Việt`** kèm hướng dẫn bật tiếng Việt ngay lần đầu vào game.
+   - Đường dẫn: `E:\Game\Pathfinder Wrath of the Righteous - Enhanced Edition`
+   - Chỉ dùng để đọc dữ liệu gốc (`enGB.json`, `blueprints.zip`, `Bundles`, `Wrath_Data`). Tuyệt đối không ghi, chỉnh sửa hay xóa bất kỳ tệp gốc nào của game.
+2. **Thư mục phát hành chuẩn 4 mục (`E:\Việt hóa\5 Pathfinder Wrath of the Righteous`):**
+   - `README.md` & `.gitignore`: Hướng dẫn cài đặt trực quan trên PC & Steam Deck, lưu ý tương thích mod ngoài.
+   - `Thư mục Việt Hóa\`: Gói cài đặt giải nén trực tiếp (`winhttp.dll`, `doorstop_config.ini`, `Wrath_Data\Managed\UnityModManager\`, `Mods\VietHoa_100\` và `Mods\VietHoa_50\`; `0` tệp `.exe`, `0` tệp nén lồng).
+   - `Hướng dẫn\`: Từ điển JSON (`THU_VIEN_THUAT_NGU.json`, `Thu_vien_thuat_ngu_AI.json`), bảng tra cứu Excel (`TRA_CUU_THUAT_NGU_PATHFINDER_WOTR.xlsx`), tài liệu quy chuẩn dịch thuật và mã nguồn mở C# (`Ma_Nguon_CSharp\`).
+3. **Cấu trúc tệp bên trong mỗi chế độ (`Mods\VietHoa_100` & `Mods\VietHoa_50`):**
+   - `VietHoa_100.dll` / `VietHoa_50.dll` & `Info.json` (`v2.0.0`): Tự động loại trừ lẫn nhau ngay trong bảng điều khiển `Ctrl + F10`, giữ nguyên nhãn ngôn ngữ mặc định của game (`English`, `Español`...).
+   - `Data\fonts_pack.bin` (`VIFN` v1): 7 bộ phông chữ SDF `2048×2048` tiếng Việt thẩm mỹ cao (*Lora* & *Chatelaine WF* trung cổ, *Arial*, *Segoe UI*).
+   - `Data\vi_strings.bin` (`VIS1` v1): Toàn bộ `110.401` chuỗi tiếng Việt chuẩn UTF-8 NFC.
+   - `Data\UI_Logo2.png`: Logo khởi động phong cách *Worldwound* tiếng Việt (tắt/bật được trong `Ctrl + F10`).
 
 ---
 
@@ -148,17 +148,17 @@ Trong engine của game, thẻ `{mf|Văn_bản_Nam|Văn_bản_Nữ}` được `K
 | Nhân vật | Xuất thân & Giọng điệu đặc trưng | Gọi MC (Bình thường) | Tự xưng | Gọi MC khi Thân thiết / Hẹn hò (Romance) | MC gọi lại |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Seelah** | Hiệp sĩ Thánh chiến của Iomedae; hào sảng, thẳng thắn, giàu tình nghĩa như người bạn vào sinh ra tử. | `cậu` / `Chỉ huy` | `tôi` | *(Không có tuyến hẹn hò)* `bạn hiền` / `cậu` | `cậu` / `cô` (xưng `tôi`) |
-| **Camellia** | Tiểu thư quý tộc nhà Horgus, Pháp sư Tâm linh; bề ngoài thanh lịch kiêu kỳ, bên trong lạnh lùng tàn nhẫn. | `{mf|ngài|tiểu thư}` / `Chỉ huy` / `{mf|anh|cô}` | `tôi` |*(Chỉ hẹn hò MC Nam)* `anh` (xưng `em` ngọt ngào nhưng sắc lạnh) | `cô` / *(hẹn hò)* `em` (xưng `tôi` / `anh`) |
+| **Camellia** | Quý cô nhà Horgus, Pháp sư Tâm linh; bề ngoài thanh lịch kiêu kỳ, bên trong lạnh lùng tàn nhẫn. | `Chỉ huy` / `{mf|anh|cô}` | `tôi` | *(Chỉ hẹn hò MC Nam)* `anh` (xưng `em` ngọt ngào nhưng sắc lạnh) | `cô` / *(hẹn hò)* `em` (xưng `tôi` / `anh`) |
 | **Lann** | Thợ săn tộc Mongrel dưới lòng đất; chân thành, tự trào, hay pha trò che giấu mặc cảm tuổi thọ ngắn. | `Chỉ huy` / `{mf|cậu|cô}` | `tôi` | *(Chỉ hẹn hò MC Nữ)* `em` / `cô` (xưng `tôi` -> `anh` khi đã thành đôi) | `cậu` / `anh` (xưng `tôi` / `em`) |
 | **Wenduag** | Chiến binh tộc Mongrel tôn thờ kẻ mạnh; hoang dã, thực dụng, quy phục quyền lực tuyệt đối. | `Chỉ huy` / `{mf|Chủ nhân|Nữ chủ nhân}` (khi phục tùng) | `tôi` / `kẻ bề tôi này` | *(Hẹn hò cả Nam & Nữ)* `{mf|anh|cô}` / `Chỉ huy` (xưng `tôi` / `{mf|em|tôi}`) | `cô` / `ngươi` (xưng `ta` / `tôi`) |
 | **Woljif** | Đạo tặc Tiefling đường phố; láu cá, mồm mép tép nhảy, sợ chết nhưng trọng nghĩa với người tốt với mình. | `sếp` / `Chỉ huy` / `{mf|ông anh|bà chị}` | `em` / `tôi` | *(Không có tuyến hẹn hò)* `sếp` / `{mf|đại ca|chị đại}` | `cậu` / `nhóc` (xưng `tôi` / `{mf|anh|chị}`) |
 | **Ember** | Cô gái Tiên (Elf) mang tâm hồn trẻ thơ trong sáng giữa chiến trường; dịu dàng, thương xót cả kẻ ác. | `{mf|anh|chị}` | `em` | *(Không có tuyến hẹn hò — tuyệt đối giữ sự trong sáng)* | `em` / `Ember` (xưng `{mf|anh|chị}`) |
 | **Nenio** | Pháp sư Kitsune cuồng khoa học bách khoa; tư duy lập dị, nói chuyện như đọc báo cáo học thuật, hay quên tên người khác. | `{mf|chàng trai|cô gái}` / `trợ lý` (người chơi luôn bị gọi là *"trợ lý"*!) | `tôi` | *(Không có tuyến hẹn hò)* `trợ lý của tôi` | `cô` / `Nenio` (xưng `tôi`) |
-| **Daeran** | Bá tước trẻ nhà Arendae; quý tộc ăn chơi, sắc sảo, mỉa mai tao nhã, dùng lời lẽ hoa mỹ che đậy bi kịch. | `Chỉ huy` / `{mf|anh bạn quý mến|tiểu thư khả ái}` | `tôi` | *(Hẹn hò cả Nam & Nữ)* `{mf|anh|em}` / `Chỉ huy yêu dấu` (xưng `{mf|tôi|anh}`) | `anh` / `cậu` / `Bá tước` (xưng `tôi` / `{mf|tôi|em}`) |
+| **Daeran** | Bá tước trẻ nhà Arendae; quý tộc ăn chơi, sắc sảo, mỉa mai tao nhã, dùng lời lẽ hoa mỹ che đậy bi kịch. | `Chỉ huy` / `{mf|anh bạn quý mến|quý cô khả ái}` | `tôi` | *(Hẹn hò cả Nam & Nữ)* `{mf|anh|em}` / `Chỉ huy yêu dấu` (xưng `{mf|tôi|anh}`) | `anh` / `cậu` / `Bá tước` (xưng `tôi` / `{mf|tôi|em}`) |
 | **Sosiel** | Giáo sĩ của nữ thần nghệ thuật Shelyn; ấm áp, điềm đạm, giàu lòng trắc ẩn nhưng đôi lúc nóng giận khi mất kiểm soát. | `Chỉ huy` / `{mf|anh|cô}` | `tôi` | *(Chỉ hẹn hò MC Nam)* `anh` (xưng `em` hoặc `tôi` chân thành, dịu dàng) | `anh` / `cậu` (xưng `tôi`) |
 | **Regill** | Paralictor của Hiệp sĩ Địa Ngục (Order of the Godclaw); câu cú cực ngắn, đanh thép, lý trí tàn nhẫn, không bao giờ nói thừa. | `Chỉ huy` | `tôi` | *(Không có tuyến hẹn hò)* `Chỉ huy` | `ông` / `Paralictor` (xưng `tôi` / `ta`) |
 | **Arueshalae** | Succubus được nữ thần Desna thức tỉnh, khát khao chuộc tội làm người lương thiện; giọng nhẹ nhàng, ngập ngừng, giàu cảm xúc. | `Chỉ huy` / `{mf|anh|chị}` | `tôi` / `em` | *(Hẹn hò cả Nam & Nữ)* `{mf|anh|chị}` (xưng `em` tha thiết, rụt rè) | `cô` / `em` (xưng `tôi` / `{mf|anh|chị}`) |
-| **Greybor** | Sát thủ người Lùn chuyên nghiệp; điềm tĩnh, coi trọng hợp đồng và danh dự nghề nghiệp, giọng từng trải. | `Chỉ huy` / `thân chủ` | `tôi` | *(Không có tuyến hẹn hò)* `người anh em` / `bằng hữu` | `ông` / `anh` (xưng `tôi`) |
+| **Greybor** | Sát thủ người Lùn chuyên nghiệp; điềm tĩnh, coi trọng hợp đồng và danh dự nghề nghiệp, giọng từng trải. | `Chỉ huy` / `thân chủ` | `tôi` | *(Không có tuyến hẹn hò)* `người anh em` / `chiến hữu` | `ông` / `anh` (xưng `tôi`) |
 | **Ulbrig** *(DLC4)* | Chiến binh hóa Điểu Sư (Shifter) từ thời Sarkoris cổ đại; bộc trực, kiêu hãnh, ngỡ ngàng trước thế giới sau 100 năm. | `Chỉ huy` / `{mf|anh|cô}` | `tôi` / `ta` | *(Hẹn hò cả Nam & Nữ)* `{mf|anh|em}` (xưng `{mf|tôi|anh}`) | `anh` / `ông` (xưng `tôi`) |
 | **Trever** | Anh trai thất lạc của Sosiel, cựu Hiệp sĩ từng gục ngã ở đấu trường quỷ; giọng nặng trĩu mặc cảm tội lỗi, kiệm lời. | `Chỉ huy` | `tôi` | *(Không có tuyến hẹn hò)* | `anh` (xưng `tôi`) |
 | **Finnean** | Linh hồn hiệp sĩ bị phong ấn trong thanh vũ khí biết nói; nhiệt thành, hơi ngây ngô vì mất ký ức. | `Chỉ huy` / `{mf|anh|chị}` | `tôi` | *(Không có tuyến hẹn hò)* | `cậu` / `Finnean` (xưng `tôi`) |

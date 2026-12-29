@@ -13,8 +13,8 @@ using UnityModManagerNet;
 [assembly: AssemblyProduct("Pathfinder: WotR Vietnamese Localization 100% UMM Mod")]
 #endif
 [assembly: AssemblyCopyright("Dich boi AI - Hieu chinh boi VNT93 (Free Localization)")]
-[assembly: AssemblyVersion("1.2.0.0")]
-[assembly: AssemblyFileVersion("1.2.0.0")]
+[assembly: AssemblyVersion("2.0.0.0")]
+[assembly: AssemblyFileVersion("2.0.0.0")]
 
 #if VIETHOA_50
 namespace PathfinderWotRVietHoa50
@@ -148,7 +148,7 @@ namespace PathfinderWotRVietHoa100
             SceneManager.sceneLoaded += OnSceneLoaded;
 
             s_CoreInitialized = true;
-            Log("Initialized " + ModConstants.SelfId + " v1.2.0 (AI & VNT93)!");
+            Log("Initialized " + ModConstants.SelfId + " v2.0.0 (AI & VNT93)!");
         }
 
         private static int GetSharedFontCount()
